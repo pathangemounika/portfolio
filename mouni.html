@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mounika Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+/* Animated background */
+
+body{
+background:linear-gradient(270deg,#ff7e5f,#6a11cb,#2575fc);
+background-size:600% 600%;
+animation:bgMove 12s ease infinite;
+color:white;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* Navigation */
+
+nav{
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ffd700;
+}
+
+/* Sections */
+
+section{
+padding:80px 20px;
+max-width:1000px;
+margin:auto;
+animation:slideUp 1s ease;
+}
+
+@keyframes slideUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* Home */
+
+.home{
+text-align:center;
+}
+
+.home img{
+width:350px;
+height:350px;
+border-radius:50%;
+border:6px solid white;
+box-shadow:0 0 25px rgba(255,255,255,0.7);
+transition:0.4s;
+}
+
+.home img:hover{
+transform:scale(1.1);
+}
+
+.home h1{
+font-size:45px;
+margin-top:15px;
+}
+
+/* Glowing Button */
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:12px 28px;
+background:linear-gradient(45deg,#ff416c,#ff4b2b);
+color:white;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+box-shadow:0 0 15px rgba(255,75,43,0.8);
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 25px rgba(255,75,43,1);
+}
+
+/* Glass cards */
+
+.card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+padding:30px;
+border-radius:20px;
+box-shadow:0 8px 30px rgba(0,0,0,0.3);
+margin-top:30px;
+}
+
+/* Skills */
+
+.skill{
+margin:12px 0;
+}
+
+.bar{
+height:12px;
+background:rgba(255,255,255,0.3);
+border-radius:20px;
+overflow:hidden;
+}
+
+.fill{
+height:12px;
+border-radius:20px;
+}
+
+.html{width:95%;background:#ff4b2b;}
+.css{width:90%;background:#36d1dc;}
+.js{width:65%;background:#ffd200;}
+.git{width:85%;background:#00c9ff;}
+.ui{width:75%;background:#fc466b;}
+
+/* Projects */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.project{
+background:rgba(255,255,255,0.2);
+backdrop-filter:blur(10px);
+padding:25px;
+border-radius:15px;
+text-align:center;
+transition:0.3s;
+}
+
+.project:hover{
+transform:translateY(-10px) scale(1.05);
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,0.6);
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#qualification">Qualification</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="home">
+
+<img src="C:\Users\patha\OneDrive\Pictures\Camera Roll\mounika.jpeg">
+
+<h1>pathange Mounika</h1>
+<p> Student| Future App Developer</p>
+
+<a href="#contact" class="btn">Hire Me</a>
+
+</section>
+
+<section id="about">
+
+<div class="card">
+
+<h2>About Me</h2>
+
+<p>
+I am Mounika,an enthusiastic student passionate about web development.I enjoy building modern and responsive websites using HTML,CSS,andJAVASCRIPT.My gole is to create innovative websites and contribute positively to society..
+</p>
+
+</div>
+
+</section>
+
+<section id="qualification">
+
+<div class="card">
+
+<h2>Qualification</h2>
+
+<ul>
+<li>SSC</li>
+<li>Intermediate</li>
+<li>Bachelor Degree (Currently Studying)</li>
+<li>Learning Web Development</li>
+</ul>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<div class="card">
+
+<h2>Skills</h2>
+
+<div class="skill">HTML5</div>
+<div class="bar"><div class="fill html"></div></div>
+
+<div class="skill">CSS3</div>
+<div class="bar"><div class="fill css"></div></div>
+
+<div class="skill">JavaScript</div>
+<div class="bar"><div class="fill js"></div></div>
+
+<div class="skill">Git & GitHub</div>
+<div class="bar"><div class="fill git"></div></div>
+
+<div class="skill">UI/UX Design</div>
+<div class="bar"><div class="fill ui"></div></div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 style="text-align:center;margin-bottom:30px;">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>Personal portfolio using HTML & CSS</p>
+</div>
+
+<div class="project">
+<h3>Registration Form</h3>
+<p>HTML form with validation</p>
+</div>
+
+<div class="project">
+<h3>Food Tracker</h3>
+<p>Healthy food tracker project</p>
+</div>
+<div class="project">
+    <h3>Class TimeTable</h3>
+        <p>student class timetable</p>
+        </div>
+        
+        </div>
+        
+        </section>
+        
+        <section id="contact">
+        
+        <div class="card">
+        
+        <h2>Contact</h2>
+        
+        <p><b>Name:</b> pathangeMounika</p>
+        <p><b>Email:</b> pathangemounika48@gmail.com</p>
+        <p><b>Phone:</b> 9014993906</p>
+        <p><b>Location:</b> Anathapur </p>
+        
+        <a href="#" class="btn">send message</a>
+        
+        </div>
+        
+        </section>
+        
+        <footer>
+        
+        <p>© 2026-pathange Mounika Portfolio</p>
+        
+        </footer>
+        
+        </body>
+        </html>
